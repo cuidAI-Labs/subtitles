@@ -1,0 +1,11 @@
+1
+00:00:01,000 --> 00:00:03,500
+Este texto veio de uma legenda.
+
+2
+00:00:04,000 --> 00:00:07,000
+Os números e tempos serão removidos.
+
+3
+00:00:08,000 --> 00:00:10,000
+Somente as falas irão para o arquivo final.

@@ -1,0 +1,12 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.java text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.properties text eol=lf
+*.srt text eol=lf
+*.txt text eol=lf
+*.xml text eol=lf
+mvnw text eol=lf
+mvnw.cmd text eol=crlf
