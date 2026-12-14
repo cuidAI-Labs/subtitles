@@ -62,7 +62,8 @@ Wrapper.
 ## Abrir no VS Code
 
 ```powershell
-cd "C:\Users\Lucas Tito\projetos\subtitles"
+git clone https://github.com/cuidAI-Labs/subtitles.git
+cd subtitles
 code .
 ```
 
